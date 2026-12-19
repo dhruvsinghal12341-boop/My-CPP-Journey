@@ -6,7 +6,7 @@ int main(){
     int j;
     for(int i = 1 ; i < n ; i++){
         j = i;
-        while(arr[j]<arr[j-1]){
+        while(arr[j]<arr[j-1]&& j>=1){
             swap(arr[j],arr[j-1]);
             j--;
         }
