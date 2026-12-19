@@ -5,7 +5,7 @@ int main() {
     for (int i = 0 ; i < 5 -1; i++){
         int s = 0;
         for(int j = 0 ; j < 5 - i - 1; j++){
-            if (arr[j]>arr[j+1]){
+            if (arr[j]<arr[j+1]){
                 swap(arr[j],arr[j+1]);
                 s++;
             }
