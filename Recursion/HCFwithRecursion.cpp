@@ -7,8 +7,8 @@ int gcd(int a , int b){
     return 3546;
 }
 int main(){
-    int a = 24;
-    int b = 36;
+    int a = 36;
+    int b = 24;
 
     cout<<gcd(a, b);
 
